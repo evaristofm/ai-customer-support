@@ -1,0 +1,12 @@
+__pycache__/
+build/
+dist/
+wheels/
+*.egg-info
+
+.venv
+
+.env
+credentials.json
+node_modules/
+dashboard/dist/
