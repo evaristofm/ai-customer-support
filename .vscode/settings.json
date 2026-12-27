@@ -1,0 +1,6 @@
+{
+  "jupyter.notebookFileRoot": "${workspaceFolder}",
+  "json.schemaDownload.trustedDomains": {
+    "https://supabase.com/schemas/": true
+  }
+}
